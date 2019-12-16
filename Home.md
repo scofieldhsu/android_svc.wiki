@@ -2,7 +2,9 @@ Welcome to the android_svc wiki!
 
 https://scofieldorz.blogspot.com/2019/12/add-disableenable-ipv6-command-for.html
 
-the command 'adb shell svc network ipv6 wlan0 disable' to disable ipv6
+
+* add commands:
+'adb shell svc network ipv6 wlan0 disable' to disable ipv6
 'adb shell svc network ipv6 wlan0 enable' to enable ipv6
 
 commands to check: (please check inet6 field)
